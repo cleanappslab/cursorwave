@@ -6,7 +6,7 @@
 
 A clean, smooth **virtual mouse pointer** for **Fire TV** and **Android TV / Google TV** remotes — built for effortless tapping, long-pressing, and scrolling inside any app.
 
-- **Latest Release:** [Download `CursorWave-v1.0.0.apk`](https://github.com/cleanappslab/cursorwave/releases/latest)
+- **Latest Release:** [Download `CursorWave-v1.0.1.apk`](https://github.com/cleanappslab/cursorwave/releases/latest)
 - **Support:** flexicast.support@gmail.com
 
 ---
@@ -22,7 +22,7 @@ A clean, smooth **virtual mouse pointer** for **Fire TV** and **Android TV / Goo
 ## Features
 
 - **Smooth remote mouse control** — Double-press **Play/Pause** to turn on, D-Pad to move, **Select** to tap or hold for long-press, single-press **Play/Pause** to turn off.
-- **Independent Scroll Mode** — Press **Menu (≡)** to switch between Move and Scroll mode with clear **Green (ON) / Red (OFF)** indicators and an on-screen green scroll badge.
+- **Independent Scroll Mode (Touch / Wheel / D-Pad)** — Press **Menu (≡)** to switch between Move and Scroll mode with clear **Green (ON) / Red (OFF)** indicators. Includes **Touch swipe**, **Mouse wheel**, and **D-Pad keys** (for YouTube & TV apps).
 - **Custom Auto-Hide Timer** — Keep the pointer on until turned off manually, or auto-hide after **10s**, **15s**, **30s**, **1 min**, or **2 min**.
 - **Back Button Control** — Navigate back inside apps while keeping the cursor active (configurable in **Controls**).
 - **Built-in Practice Arena** — Test taps, long-presses, small targets, and scrolling safely.
@@ -48,21 +48,21 @@ A clean, smooth **virtual mouse pointer** for **Fire TV** and **Android TV / Goo
 1. Open **Settings → My Fire TV → Developer Options** and enable:
    - **Install unknown apps** (for Downloader or your file manager)
    - **ADB Debugging**
-2. Download **`CursorWave-v1.0.0.apk`** from the [Releases page](https://github.com/cleanappslab/cursorwave/releases/latest) and install it.
+2. Download **`CursorWave-v1.0.1.apk`** from the [Releases page](https://github.com/cleanappslab/cursorwave/releases/latest) and install it.
 3. Open **CursorWave** and follow the one-time on-screen **Setup** prompt.
 
 ### Android TV / Google TV
-1. Install **`CursorWave-v1.0.0.apk`**.
+1. Install **`CursorWave-v1.0.1.apk`**.
 2. Enable **CursorWave** in **Settings → Accessibility**.
 
 ---
 
 ## Integrity Check
 
-- **File:** `CursorWave-v1.0.0.apk`
-- **Version:** `1.0.0` (`versionCode 6`)
+- **File:** `CursorWave-v1.0.1.apk`
+- **Version:** `1.0.1` (`versionCode 7`)
 - **Signed by:** `CN=CursorWave, O=CleanAppsLab`
-- **SHA-256:** `1aae26f9c9fda560341bc94ad239e439a3a75660bf3e819d1770ac868dae60da`
+- **SHA-256:** `2201cc0eb090717315f6827c0b6136181b4f3a33548744a91a91d91a2078b192`
 
 ---
 
