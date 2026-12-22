@@ -8,6 +8,7 @@ A clean, smooth **virtual mouse pointer** for **Fire TV** and **Android TV / Goo
 
 - **Latest Release:** [Download `CursorWave-v1.0.1.apk`](https://github.com/cleanappslab/cursorwave/releases/latest)
 - **Support:** flexicast.support@gmail.com
+-  📣 Join our Telegram channel for updates & tips: https://t.me/CleanAppsLab
 
 ---
 
